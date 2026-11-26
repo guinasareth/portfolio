@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Portfólio de Gui Nasareth, estudante de Ciência da Computação no UDF. Projetos acadêmicos, experiência profissional e trabalhos de desenho.">
+  <link rel="canonical" href="https://guinasareth.github.io/portfolio/">
+  <meta property="og:url" content="https://guinasareth.github.io/portfolio/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Gui Nasareth — Portfólio">
+  <meta property="og:description" content="Entre tecnologia, criatividade e ideias. Conheça meus projetos, minha trajetória e meus desenhos.">
+  <meta property="og:image" content="https://guinasareth.github.io/portfolio/assets/images/compartilhamento.jpg">
+  <meta property="og:image:alt" content="Gui Nasareth — Entre tecnologia, criatividade e ideias.">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <title>Gui Nasareth — Portfólio</title>
+  <link rel="icon" type="image/png" href="assets/icons/gn.png">
+  <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#inicio" aria-label="Gui Nasareth, início">
+        <span class="brand-mark" aria-hidden="true">GN</span>
+        <span>Gui Nasareth</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="navegacao" aria-expanded="false" hidden>
+        Menu <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="navegacao" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#interesses">Interesses</a>
+        <a class="nav-contact" href="#contato">Contato</a>
+      </nav>
+    </div>
+    <div class="reading-progress" aria-hidden="true" hidden></div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <section class="hero shell" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow hero-field">Ciência da Computação <span>·</span> UDF</p>
+        <h1 id="hero-title">GUI <span>NASARETH</span></h1>
+        <p class="hero-title">Entre tecnologia, criatividade e ideias.</p>
+        <p class="hero-description">Estudante de Ciência da Computação. Explorando o desenvolvimento de software e transformando curiosidade em projetos.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#projetos">Ver projetos</a>
+          <a class="button button-outline" href="#contato">Contato</a>
+        </div>
+      </div>
+      <div class="hero-visual depth-scene" data-tilt>
+        <div class="hero-depth depth-surface">
+          <div class="hero-picture">
+            <img src="assets/images/monitor.webp" alt="Monitor exibindo linhas de código em um ambiente escuro" width="1500" height="1000" fetchpriority="high">
+          </div>
+          <div class="hero-outline" aria-hidden="true"></div>
+          <div class="monogram-scene" aria-hidden="true">
+            <div class="monogram-cube">
+              <span class="cube-face cube-front">GN</span>
+              <span class="cube-face cube-back">GN</span>
+              <span class="cube-face cube-right"></span>
+              <span class="cube-face cube-left"></span>
+              <span class="cube-face cube-top"></span>
+              <span class="cube-face cube-bottom"></span>
+            </div>
+          </div>
+        </div>
+        <button class="cube-control" type="button" aria-label="Girar o monograma em 3D" hidden>
+          <span aria-hidden="true"></span>Girar em 3D
+        </button>
+      </div>
+      <div class="hero-footer">
+        <a class="scroll-link" href="#sobre"><span class="scroll-glyph" aria-hidden="true"></span>Role para explorar</a>
+        <span class="hero-location">Brasília, DF · Brasil</span>
+      </div>
+    </section>
+
+    <section class="section shell about" id="sobre" aria-labelledby="sobre-title">
+      <div class="about-grid">
+        <div class="about-copy">
+          <p class="eyebrow">Sobre mim</p>
+          <h2 id="sobre-title">Da curiosidade<br>ao código.</h2>
+          <div class="prose">
+            <p>Meu nome é Guilherme Nasareth de Sousa. Estudo Ciência da Computação no UDF, em Brasília, e desde criança gosto de mexer em computadores e entender como as coisas funcionam.</p>
+            <p>Na graduação, comecei a transformar esse interesse em projetos de programação e desenvolvimento de software. Hoje, quero aprofundar o que aprendo e construir minha trajetória profissional em tecnologia. No tempo livre, gosto de desenhar no papel e no digital.</p>
+          </div>
+          <blockquote>A curiosidade sempre foi o ponto de partida. A tecnologia se tornou o caminho para transformar ideias em realidade.</blockquote>
+        </div>
+        <figure class="portrait">
+          <img src="assets/images/gui-nasareth.webp" alt="Gui Nasareth de óculos em um autorretrato no espelho" width="900" height="1200" loading="lazy" decoding="async">
+          <figcaption>Gui Nasareth <span>Brasília, DF</span></figcaption>
+        </figure>
+      </div>
+      <div class="technologies" aria-labelledby="tecnologias-title">
+        <h3 id="tecnologias-title">Tecnologias</h3>
+        <dl class="tech-grid">
+          <div><dt>Programação</dt><dd>Python <span>·</span> C</dd></div>
+          <div><dt>Desenvolvimento web</dt><dd>HTML5 <span>·</span> CSS3 <span>·</span> JavaScript</dd></div>
+          <div><dt>Banco de dados</dt><dd>SQL</dd></div>
+          <div><dt>Ferramentas</dt><dd>Git <span>·</span> GitHub</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section shell projects" id="projetos" aria-labelledby="projetos-title">
+      <header class="section-heading">
+        <p class="eyebrow">Projetos</p>
+        <h2 id="projetos-title">Ideias em prática.</h2>
+      </header>
+      <article class="feature-project">
+        <div class="project-scene depth-scene" data-tilt>
+          <a href="pages/devsolidario.html" class="project-image feature-image depth-surface depth-shine" aria-label="Conhecer o projeto DevSolidário">
+            <img src="assets/images/devsolidario.webp" alt="Captura da página inicial do DevSolidário, com opções para estudantes e ONGs" width="1536" height="793" loading="lazy" decoding="async">
+          </a>
+        </div>
+        <div class="feature-copy">
+          <p class="eyebrow project-type">Projeto acadêmico · 3 integrantes</p>
+          <h3>DevSolidário</h3>
+          <p>Uma plataforma para conectar estudantes de tecnologia a ONGs e projetos sociais que precisam de soluções digitais.</p>
+          <p>O MVP demonstra a publicação de demandas, a candidatura, a validação das entregas e a emissão de comprovantes com dados de exemplo.</p>
+          <ul class="tags" aria-label="Tecnologias do DevSolidário">
+            <li>React</li><li>Vite</li><li>Tailwind CSS</li>
+          </ul>
+          <a class="text-link" href="pages/devsolidario.html">Conhecer o projeto</a>
+        </div>
+      </article>
+      <div class="project-grid">
+        <article class="secondary-project">
+          <div class="project-scene depth-scene" data-tilt>
+            <div class="depth-surface depth-shine">
+              <img class="project-image" src="assets/images/habilita.webp" alt="Ilustração conceitual do Habilita+ com um roteiro da primeira habilitação, checklist e simulado" width="1200" height="730" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="secondary-copy">
+            <p class="eyebrow project-type">Pesquisa e prototipagem</p>
+            <h3>Habilita+</h3>
+            <p>Projeto acadêmico de concepção de uma plataforma para quem está em busca da primeira CNH. A pesquisa sobre as dificuldades dos candidatos orientou a proposta de organizar etapas, checklists, simulados teóricos e informações resumidas sobre legislação.</p>
+            <ul class="tags" aria-label="Métodos do Habilita+">
+              <li>UX/UI</li><li>Requisitos</li><li>Prototipagem</li>
+            </ul>
+          </div>
+        </article>
+        <article class="secondary-project">
+          <div class="project-scene depth-scene" data-tilt>
+            <div class="depth-surface depth-shine">
+              <img class="project-image" src="assets/images/calculadora.webp" alt="Ilustração conceitual da calculadora científica com o exemplo de raiz quadrada de 144" width="1200" height="730" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="secondary-copy">
+            <p class="eyebrow project-type">Projeto de aprendizado</p>
+            <h3>Calculadora científica</h3>
+            <p>Exercício de lógica de programação em Python. A calculadora reúne operações básicas, potenciação, raiz quadrada, logaritmos e funções trigonométricas.</p>
+            <ul class="tags" aria-label="Tecnologia da calculadora">
+              <li>Python</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section shell experience" id="experiencia" aria-labelledby="experiencia-title">
+      <div>
+        <p class="eyebrow">Experiência</p>
+        <h2 id="experiencia-title">Trajetória profissional.</h2>
+      </div>
+      <article class="experience-entry">
+        <p class="eyebrow project-type">Estágio atual</p>
+        <h3>BRB — Banco de Brasília S.A.</h3>
+        <p class="experience-role">Estagiário em Recuperação de Crédito</p>
+        <p>O estágio integra minha formação profissional enquanto curso Ciência da Computação.</p>
+      </article>
+    </section>
+
+    <section class="personal" id="interesses" aria-labelledby="interesses-title">
+      <div class="section shell">
+        <header class="section-heading">
+          <p class="eyebrow">Interesses pessoais</p>
+          <h2 id="interesses-title">Além da tecnologia.</h2>
+        </header>
+        <div class="drawing-heading" id="desenhos">
+          <h3>Entre o papel e o digital</h3>
+          <p>No papel, desenho personagens de animes e games e estudo expressões, poses e sombras. No digital, uso a mesa gráfica para trabalhar detalhes do retrato, como o cabelo e os acessórios.</p>
+        </div>
+        <div class="gallery-filters" role="group" aria-label="Filtrar desenhos por técnica" hidden>
+          <button type="button" data-filter="all" aria-pressed="true" aria-controls="galeria">Todos</button>
+          <button type="button" data-filter="paper" aria-pressed="false" aria-controls="galeria">No papel</button>
+          <button type="button" data-filter="digital" aria-pressed="false" aria-controls="galeria">Digital</button>
+          <span class="gallery-count" role="status"></span>
+        </div>
+        <div class="gallery" id="galeria" aria-label="Galeria de desenhos">
+          <figure class="gallery-item gallery-main depth-scene" data-medium="digital" data-tilt>
+            <a class="gallery-link depth-surface depth-shine" href="assets/images/retrato-digital.webp">
+              <img src="assets/images/retrato-digital.webp" alt="Retrato digital em preto e branco com cabelo ondulado e acessórios detalhados" width="1150" height="1610" loading="lazy" decoding="async">
+              <span class="gallery-expand" aria-hidden="true">+</span>
+            </a>
+            <figcaption>Retrato digital</figcaption>
+          </figure>
+          <figure class="gallery-item gallery-process depth-scene" data-medium="digital" data-tilt>
+            <a class="gallery-link depth-surface depth-shine" href="assets/images/processo-digital.webp">
+              <img src="assets/images/processo-digital.webp" alt="Retrato em andamento na tela do computador, com mesa digitalizadora ao lado" width="1400" height="1050" loading="lazy" decoding="async">
+              <span class="gallery-expand" aria-hidden="true">+</span>
+            </a>
+            <figcaption>Processo no digital</figcaption>
+          </figure>
+          <figure class="gallery-item gallery-paper gallery-expression depth-scene" data-medium="paper" data-tilt>
+            <a class="gallery-link depth-surface depth-shine" href="assets/images/estudo-expressao.webp">
+              <img src="assets/images/estudo-expressao.webp" alt="Kaiser com os olhos arregalados em um esboço a lápis no caderno" width="899" height="1599" loading="lazy" decoding="async">
+              <span class="gallery-expand" aria-hidden="true">+</span>
+            </a>
+            <figcaption>Kaiser de Blue Lock</figcaption>
+          </figure>
+          <figure class="gallery-item gallery-paper depth-scene" data-medium="paper" data-tilt>
+            <a class="gallery-link depth-surface depth-shine" href="assets/images/personagem-cajado.webp">
+              <img src="assets/images/personagem-cajado.webp" alt="Frieren segurando seu cajado em um desenho a lápis" width="899" height="1599" loading="lazy" decoding="async">
+              <span class="gallery-expand" aria-hidden="true">+</span>
+            </a>
+            <figcaption>Frieren de Sousou no Frieren</figcaption>
+          </figure>
+          <figure class="gallery-item gallery-paper depth-scene" data-medium="paper" data-tilt>
+            <a class="gallery-link depth-surface depth-shine" id="desenho-2b" href="assets/images/personagem-espadas.webp">
+              <img src="assets/images/personagem-espadas.webp" alt="2B com a venda nos olhos e espadas nas costas em um desenho a lápis" width="899" height="1599" loading="lazy" decoding="async">
+              <span class="gallery-expand" aria-hidden="true">+</span>
+            </a>
+            <figcaption>2B de NieR:Automata</figcaption>
+          </figure>
+          <figure class="gallery-item gallery-paper depth-scene" data-medium="paper" data-tilt>
+            <a class="gallery-link depth-surface depth-shine" href="assets/images/estudo-sombras.webp">
+              <img src="assets/images/estudo-sombras.webp" alt="Himeno sentada em um desenho a lápis com sombras no cabelo e na roupa" width="899" height="1599" loading="lazy" decoding="async">
+              <span class="gallery-expand" aria-hidden="true">+</span>
+            </a>
+            <figcaption>Himeno de Chainsaw Man</figcaption>
+          </figure>
+        </div>
+
+        <article class="hobby hobby-anime" aria-labelledby="animes-title">
+          <div class="anime-posters" role="group" aria-label="Pôsteres oficiais">
+            <div class="anime-poster depth-scene" data-tilt>
+              <a class="poster-link depth-surface depth-shine" href="#anime-bleach" data-anime-select>
+                <img src="assets/images/anime-bleach.webp" alt="Arte oficial de Bleach: Thousand-Year Blood War, com Ichigo em primeiro plano sobre fundo vermelho" width="900" height="1272" loading="lazy" decoding="async">
+                <span class="poster-caption"><strong>Bleach</strong><span>VIZ Media</span></span>
+              </a>
+            </div>
+            <div class="anime-poster depth-scene" data-tilt>
+              <a class="poster-link depth-surface depth-shine" href="#anime-rezero" data-anime-select>
+                <img src="assets/images/anime-rezero.webp" alt="Arte oficial de Re:Zero com Subaru e outros personagens entre fragmentos de vidro" width="900" height="1276" loading="lazy" decoding="async">
+                <span class="poster-caption"><strong>Re:Zero</strong><span>KADOKAWA</span></span>
+              </a>
+            </div>
+          </div>
+          <div class="hobby-copy">
+            <h3 id="animes-title">Animes</h3>
+            <p>Bleach e Re:Zero são meus favoritos. Os animes também aparecem no que desenho, como nos estudos de expressão do Kaiser e nos traços da Frieren e da Himeno.</p>
+            <div class="anime-list">
+              <details id="anime-bleach" name="anime-favorito" open>
+                <summary><span>Bleach</span><span class="anime-genre">Ação sobrenatural</span></summary>
+                <div class="anime-entry">
+                  <p>Ichigo Kurosaki consegue ver espíritos e assume o papel de shinigami para proteger os vivos e enfrentar os Hollows.</p>
+                  <a class="text-link" href="https://www.viz.com/blog/posts/official-bleach-thousand-year-blood-war-trailer">Ver trailer oficial de Bleach</a>
+                </div>
+              </details>
+              <details id="anime-rezero" name="anime-favorito">
+                <summary><span>Re:Zero</span><span class="anime-genre">Fantasia · Isekai</span></summary>
+                <div class="anime-entry">
+                  <p>Subaru Natsuki é transportado para outro mundo e descobre que volta no tempo quando morre. A cada retorno, ele precisa encontrar um jeito diferente de seguir em frente.</p>
+                  <a class="text-link" href="https://kadokawa-anime.com/titles/entry-224.html">Ver trailers oficiais de Re:Zero</a>
+                </div>
+              </details>
+            </div>
+          </div>
+        </article>
+
+        <article class="hobby hobby-music" aria-labelledby="musica-title">
+          <div class="hobby-copy">
+            <h3 id="musica-title">Música e games</h3>
+            <div class="hobby-notes">
+              <section aria-labelledby="guitarra-title">
+                <h4 id="guitarra-title">Guitarra</h4>
+                <p>Gosto de ouvir música e também de tocar. Na guitarra, posso experimentar como o ritmo, o timbre e o jeito de tocar mudam o som de uma mesma frase.</p>
+              </section>
+              <section aria-labelledby="games-title">
+                <h4 id="games-title">Games</h4>
+                <p>Videogames são outro passatempo meu. Esse interesse também aparece nos desenhos. Um exemplo é a 2B, de NieR:Automata, que desenhei a lápis.</p>
+                <a class="text-link" href="assets/images/personagem-espadas.webp" data-gallery-target="desenho-2b">Ver meu desenho da 2B</a>
+              </section>
+            </div>
+          </div>
+          <div class="hobby-media">
+            <img class="hobby-image guitar-image" src="assets/images/guitarra.webp" alt="Gui Nasareth segurando uma guitarra elétrica preta com escudo branco" width="830" height="1400" loading="lazy" decoding="async">
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section shell contact" id="contato" aria-labelledby="contato-title">
+      <div>
+        <p class="eyebrow">Contato</p>
+        <h2 id="contato-title">Vamos<br>trocar ideias?</h2>
+      </div>
+      <div class="contact-methods">
+        <ul class="contact-list">
+          <li><a href="https://github.com/guinasareth"><span>GitHub</span><span class="contact-handle">@guinasareth</span></a></li>
+          <li data-linkedin-row hidden><a data-linkedin><span>LinkedIn</span><span class="contact-handle">Ver perfil</span></a></li>
+          <li class="email-row" data-email-row hidden>
+            <a data-email><span>E-mail</span><span class="contact-handle" data-email-text></span></a>
+            <button class="copy-button" type="button" data-copy-email>Copiar e-mail</button>
+          </li>
+        </ul>
+        <p class="copy-status" data-copy-status role="status" hidden></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell site-footer">
+    <a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true">GN</span><span>Gui Nasareth</span></a>
+    <a class="text-link" href="#inicio">Voltar ao topo</a>
+  </footer>
+
+  <dialog class="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox-inner">
+      <button type="button" class="lightbox-close" aria-label="Fechar imagem" autofocus>×</button>
+      <figure>
+        <div class="lightbox-frame">
+          <img class="lightbox-image" alt="">
+        </div>
+        <figcaption id="lightbox-title" aria-live="polite" aria-atomic="true"></figcaption>
+      </figure>
+      <div class="lightbox-controls" aria-label="Navegação da galeria">
+        <button type="button" class="lightbox-previous">Anterior</button>
+        <span class="lightbox-count"></span>
+        <button type="button" class="lightbox-next">Próximo</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
